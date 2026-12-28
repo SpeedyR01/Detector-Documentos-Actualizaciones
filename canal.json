@@ -1,0 +1,5 @@
+{
+ "version": "1.1",
+ "huella": "74833799b26acefaeffd45dbda3f71be5c4768087f9ee69b187a415a3375b738",
+ "notas": "El programa ahora se actualiza solo: avisa cuando hay una versión nueva y la instala al reiniciar."
+}
