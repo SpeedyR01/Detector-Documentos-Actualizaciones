@@ -1,5 +1,5 @@
 {
- "version": "1.1",
- "huella": "74833799b26acefaeffd45dbda3f71be5c4768087f9ee69b187a415a3375b738",
- "notas": "El programa ahora se actualiza solo: avisa cuando hay una versión nueva y la instala al reiniciar."
+ "version": "1.2",
+ "huella": "e5cdf73d8214dd12ca658d6b02971d8d7d8f5266e5ee676fb80c25f985935e6d",
+ "notas": "La ficha del contratista ya no pide edad, sexo ni meses de experiencia.\nYa no se pide la libreta militar.\nLa experiencia se sigue revisando (titular, fechas y funciones) y se muestra la suma, sin exigir un mínimo.\nDespués de actualizar, use «Revisar a todos» para poner al día los resultados."
 }
